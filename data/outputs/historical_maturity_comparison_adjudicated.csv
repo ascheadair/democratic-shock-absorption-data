@@ -1,0 +1,16 @@
+period,maturity,risk_years,native_coups,adjudicated_coups,adjudicated_rate_per1000
+M1,democratic_observed20plus,28,0.0,0.0,0.0
+M1,democratic_observed_under20,19,0.0,0.0,0.0
+M1,nondemocratic_BMR,496,56.0,56.0,112.90322580645162
+M2,democratic_observed20plus,212,1.0,1.0,4.716981132075472
+M2,democratic_observed_under20,193,1.0,1.0,5.181347150259067
+M2,nondemocratic_BMR,1852,157.0,157.0,84.7732181425486
+M3,democratic_observed20plus,358,2.0,2.0,5.58659217877095
+M3,democratic_observed_under20,289,13.0,13.0,44.982698961937714
+M3,nondemocratic_BMR,1044,81.0,81.0,77.58620689655173
+M4,democratic_observed20plus,938,3.0,3.0,3.1982942430703623
+M4,democratic_observed_under20,926,41.0,41.0,44.27645788336933
+M4,nondemocratic_BMR,3387,197.0,197.0,58.163566578092706
+M5,democratic_observed20plus,738,3.0,2.0,2.710027100271003
+M5,democratic_observed_under20,929,9.0,9.0,9.68783638320775
+M5,nondemocratic_BMR,1414,34.0,34.0,24.045261669024047

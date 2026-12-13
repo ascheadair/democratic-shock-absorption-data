@@ -1,0 +1,11 @@
+period,pre_regime,country_years,named_regime_terminations,coup_terminations_native,coup_terminations_adjudicated,named_terminations_per1000_country_years,coup_terminations_per1000_country_years,unit_note
+M1,democratic_BMR,47,0.0,0.0,0.0,0.0,0.0,"mode of named-regime termination, not complete coup universe; democracy-family collapse is separate"
+M1,nondemocratic_BMR,1235,104.0,44.0,44.0,84.21052631578948,35.62753036437247,"mode of named-regime termination, not complete coup universe; democracy-family collapse is separate"
+M2,democratic_BMR,464,14.0,2.0,2.0,30.17241379310345,4.310344827586207,"mode of named-regime termination, not complete coup universe; democracy-family collapse is separate"
+M2,nondemocratic_BMR,2782,242.0,96.0,96.0,86.98777857656363,34.507548526240114,"mode of named-regime termination, not complete coup universe; democracy-family collapse is separate"
+M3,democratic_BMR,700,59.0,19.0,19.0,84.28571428571429,27.142857142857142,"mode of named-regime termination, not complete coup universe; democracy-family collapse is separate"
+M3,nondemocratic_BMR,1393,189.0,63.0,63.0,135.678391959799,45.22613065326633,"mode of named-regime termination, not complete coup universe; democracy-family collapse is separate"
+M4,democratic_BMR,1736,64.0,39.0,38.0,36.866359447004605,21.889400921658986,"mode of named-regime termination, not complete coup universe; democracy-family collapse is separate"
+M4,nondemocratic_BMR,3481,330.0,167.0,167.0,94.80034472852628,47.974719908072395,"mode of named-regime termination, not complete coup universe; democracy-family collapse is separate"
+M5,democratic_BMR,2110,47.0,17.0,17.0,22.274881516587676,8.056872037914692,"mode of named-regime termination, not complete coup universe; democracy-family collapse is separate"
+M5,nondemocratic_BMR,1814,151.0,33.0,33.0,83.24145534729878,18.191841234840133,"mode of named-regime termination, not complete coup universe; democracy-family collapse is separate"

@@ -1,0 +1,4 @@
+group,user_reference_risk_years,user_reference_attempts,user_reference_successful_coups,reproduced_risk_years,reproduced_attempts,reproduced_successful_coups,risk_years_if_event_year_panel_row_required,risk_year_difference,attempt_difference,success_difference,reproduced_successful_per1000,audit_status,source_ids,source_paths
+all_democratic_family,4379,54,23,4379,54.0,23.0,4378,0,0.0,0.0,5.252340717058689,exact_match,S-PT|S-VDEM|S-COW,original normalized regime-year and shock tables frozen unchanged
+democratic_prior20plus,2450,5,0,2450,5.0,0.0,2450,0,0.0,0.0,0.0,exact_match,S-PT|S-VDEM|S-COW,original normalized regime-year and shock tables frozen unchanged
+nondemocratic,6695,434,219,6694,434.0,219.0,6692,-1,0.0,0.0,32.715864953689874,denominator_boundary_difference_open; no invented reconciliation,S-PT|S-VDEM|S-COW,original normalized regime-year and shock tables frozen unchanged

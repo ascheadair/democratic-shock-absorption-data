@@ -1,0 +1,11 @@
+period,pre_year_democracy,onsets,same_family_at5_observed,same_family_continuously_through5,GDP_baseline_observed,source_banking_exit_observed,descriptive_only
+M1,0.0,19,19,19.0,19,18,1
+M1,1.0,5,5,5.0,5,5,1
+M2,0.0,48,48,43.0,48,48,1
+M2,1.0,18,18,18.0,18,18,1
+M3,0.0,26,26,24.0,26,26,1
+M3,1.0,35,35,28.0,35,35,1
+M4,0.0,29,29,15.0,29,28,1
+M4,1.0,24,24,22.0,24,24,1
+M5,0.0,23,23,17.0,23,20,1
+M5,1.0,53,53,50.0,53,42,1

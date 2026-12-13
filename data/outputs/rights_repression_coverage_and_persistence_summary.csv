@@ -1,0 +1,11 @@
+period,prior_year_democracy_BMR,source_country_years,physical_integrity_nonmissing,mean_physical_integrity,adjacent_same_named_regime_pairs,same_regime_pairs_with_lower_physical_integrity,note
+M1,0.0,1557,1557,0.4421727681438664,1455,13,descriptive source-scale movements; no significance threshold or causal claim; missing not zero
+M1,1.0,47,47,0.5880000000000002,47,0,descriptive source-scale movements; no significance threshold or causal claim; missing not zero
+M2,0.0,2936,2934,0.45567995910020453,2695,64,descriptive source-scale movements; no significance threshold or causal claim; missing not zero
+M2,1.0,464,464,0.8416637931034482,451,3,descriptive source-scale movements; no significance threshold or causal claim; missing not zero
+M3,0.0,1390,1390,0.36582661870503597,1221,109,descriptive source-scale movements; no significance threshold or causal claim; missing not zero
+M3,1.0,700,700,0.8256342857142857,646,27,descriptive source-scale movements; no significance threshold or causal claim; missing not zero
+M4,0.0,3551,3551,0.3317569698676429,3247,256,descriptive source-scale movements; no significance threshold or causal claim; missing not zero
+M4,1.0,1804,1804,0.8113564301552106,1741,81,descriptive source-scale movements; no significance threshold or causal claim; missing not zero
+M5,0.0,2408,2408,0.4515610465116279,2232,412,descriptive source-scale movements; no significance threshold or causal claim; missing not zero
+M5,1.0,2862,2862,0.846764500349406,2811,380,descriptive source-scale movements; no significance threshold or causal claim; missing not zero

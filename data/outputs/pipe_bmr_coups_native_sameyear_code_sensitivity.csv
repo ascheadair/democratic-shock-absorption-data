@@ -1,0 +1,11 @@
+period,pre_regime,risk_years,successful_coups,successful_coups_per_1000_risk_years
+M1,democratic_BMR,32,0.0,0.0
+M1,nondemocratic_BMR,450,51.0,113.33333333333333
+M2,democratic_BMR,405,2.0,4.938271604938271
+M2,nondemocratic_BMR,1852,157.0,84.7732181425486
+M3,democratic_BMR,647,15.0,23.183925811437405
+M3,nondemocratic_BMR,1044,81.0,77.58620689655173
+M4,democratic_BMR,1864,44.0,23.605150214592275
+M4,nondemocratic_BMR,3387,197.0,58.163566578092706
+M5,democratic_BMR,891,8.0,8.978675645342312
+M5,nondemocratic_BMR,852,27.0,31.690140845070424

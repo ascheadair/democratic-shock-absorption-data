@@ -1,0 +1,16 @@
+period,age_group,risk_years,successful_coups,first_year,last_year,successful_coups_per_1000_risk_years
+M1,democratic_observed_20plus,28,0.0,1820,1847,0.0
+M1,democratic_observed_under20,19,0.0,1801,1819,0.0
+M1,nondemocratic_BMR,496,56.0,1801,1847,112.90322580645162
+M2,democratic_observed_20plus,212,1.0,1848,1913,4.716981132075472
+M2,democratic_observed_under20,193,1.0,1849,1913,5.181347150259067
+M2,nondemocratic_BMR,1852,157.0,1848,1913,84.7732181425486
+M3,democratic_observed_20plus,358,2.0,1914,1945,5.58659217877095
+M3,democratic_observed_under20,289,13.0,1914,1945,44.982698961937714
+M3,nondemocratic_BMR,1044,81.0,1914,1945,77.58620689655173
+M4,democratic_observed_20plus,938,3.0,1946,1990,3.1982942430703623
+M4,democratic_observed_under20,926,41.0,1946,1990,44.27645788336933
+M4,nondemocratic_BMR,3387,197.0,1946,1990,58.163566578092706
+M5,democratic_observed_20plus,738,3.0,1991,2008,4.065040650406504
+M5,democratic_observed_under20,929,9.0,1991,2008,9.68783638320775
+M5,nondemocratic_BMR,1414,34.0,1991,2008,24.045261669024047

@@ -1,0 +1,13 @@
+core_region,father_to_son,ruler_spells,ruler_years_calendar_difference,domestic_depositions,exposure_lower,exposure_upper,author_zero_to_one_exposure,rate_lower_from_year_precision,rate_upper_from_year_precision,rate_author_zero_to_one_sensitivity,inference_limit
+East_Asia,0,97,1233,30,1141,1330,1238,22.55639097744361,26.292725679228745,24.232633279483036,descriptive ruler exposure; not polity failure hazard or modern democracy comparison
+East_Asia,1,72,1280,4,1210,1349,1281,2.965159377316531,3.3057851239669422,3.12256049960968,descriptive ruler exposure; not polity failure hazard or modern democracy comparison
+Europe,0,821,8027,200,7278,8843,8099,22.61675901843266,27.480076944215444,24.69440671687863,descriptive ruler exposure; not polity failure hazard or modern democracy comparison
+Europe,1,564,11943,95,11387,12493,11951,7.604258384695429,8.342847106349346,7.94912559618442,descriptive ruler exposure; not polity failure hazard or modern democracy comparison
+Indian_Subcontinent,0,129,1582,44,1465,1708,1594,25.761124121779858,30.034129692832764,27.603513174404014,descriptive ruler exposure; not polity failure hazard or modern democracy comparison
+Indian_Subcontinent,1,428,7063,48,6669,7486,7097,6.411969008816458,7.197480881691408,6.763421163872058,descriptive ruler exposure; not polity failure hazard or modern democracy comparison
+Inner_Asia,0,172,1878,40,1721,2049,1893,19.521717911176182,23.24230098779779,21.130480718436345,descriptive ruler exposure; not polity failure hazard or modern democracy comparison
+Inner_Asia,1,13,283,3,270,296,283,10.135135135135135,11.11111111111111,10.60070671378092,descriptive ruler exposure; not polity failure hazard or modern democracy comparison
+Middle_East,0,309,3094,115,2815,3401,3124,33.81358423992943,40.852575488454704,36.81177976952625,descriptive ruler exposure; not polity failure hazard or modern democracy comparison
+Middle_East,1,119,1733,23,1619,1850,1738,12.432432432432432,14.206300185299568,13.233601841196778,descriptive ruler exposure; not polity failure hazard or modern democracy comparison
+Southeast_Asia,0,100,1394,38,1301,1493,1401,25.452109845947756,29.208301306687165,27.123483226266952,descriptive ruler exposure; not polity failure hazard or modern democracy comparison
+Southeast_Asia,1,148,2024,22,1886,2169,2034,10.142923005993545,11.664899257688228,10.816125860373647,descriptive ruler exposure; not polity failure hazard or modern democracy comparison

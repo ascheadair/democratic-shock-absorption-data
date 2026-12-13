@@ -1,0 +1,11 @@
+period,pre_regime,source_years,heads_observed_years,extra_head_spells,constitutional_first_exits,force_first_exits,foreign_first_exits,selfcoup_years,selfcoup_observed_years,note
+M1,democratic_BMR,47,47,9,8,0,0,0,47,"head-spell count is a turnover indicator, not a complete cabinet chronology; exit is first exit only"
+M1,nondemocratic_BMR,587,442,345,113,37,0,8,244,"head-spell count is a turnover indicator, not a complete cabinet chronology; exit is first exit only"
+M2,democratic_BMR,407,340,165,111,2,0,1,271,"head-spell count is a turnover indicator, not a complete cabinet chronology; exit is first exit only"
+M2,nondemocratic_BMR,1937,1757,825,376,122,1,32,925,"head-spell count is a turnover indicator, not a complete cabinet chronology; exit is first exit only"
+M3,democratic_BMR,658,619,345,199,11,1,8,417,"head-spell count is a turnover indicator, not a complete cabinet chronology; exit is first exit only"
+M3,nondemocratic_BMR,1136,959,481,212,61,2,21,511,"head-spell count is a turnover indicator, not a complete cabinet chronology; exit is first exit only"
+M4,democratic_BMR,1902,1857,559,396,39,0,6,1351,"head-spell count is a turnover indicator, not a complete cabinet chronology; exit is first exit only"
+M4,nondemocratic_BMR,3595,3539,773,204,175,1,37,1501,"head-spell count is a turnover indicator, not a complete cabinet chronology; exit is first exit only"
+M5,democratic_BMR,1782,1761,532,251,9,0,3,765,"head-spell count is a turnover indicator, not a complete cabinet chronology; exit is first exit only"
+M5,nondemocratic_BMR,1527,1512,268,93,35,1,6,647,"head-spell count is a turnover indicator, not a complete cabinet chronology; exit is first exit only"
