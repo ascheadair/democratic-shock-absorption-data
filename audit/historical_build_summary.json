@@ -1,0 +1,21 @@
+{
+  "vdem_rows": 28092,
+  "vdem_countries": 202,
+  "hrd_spells": 1996,
+  "hrd_termination_events": 1830,
+  "hrd_pre1946_terminations": 1063,
+  "hrd_by_end_period": {
+    "M1": 301,
+    "M2": 383,
+    "M3": 379,
+    "M4": 544,
+    "M5": 223
+  },
+  "pipe_rows": 18235,
+  "pipe_countries": 205,
+  "pipe_successful_coups_native_sum": 652.0,
+  "pipe_selfcoup_years_native": 135,
+  "rr_year_rows": 15190,
+  "rr_countries": 70,
+  "rr_positive_crisis_years": 7802
+}

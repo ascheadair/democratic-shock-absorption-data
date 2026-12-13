@@ -1,0 +1,37 @@
+check,status,detail
+frozen_original_SHA256,PASS,original122MB release unchanged
+unique_source_IDs,PASS,2261
+unique_claim_IDs,PASS,195
+all_acquired_raw_checksums_match,PASS,2153
+HTTP200_challenges_excluded_from_content_acquisition,PASS,"[{'source_id': 'N-CRISISDB-PAPER', 'acquisition_audit_status': 'blocked_response_preserved'}, {'source_id': 'N-NZ-FLU-ARCH', 'acquisition_audit_status': 'blocked_response_preserved'}]"
+PIPE_native_country_year_unique,PASS,18235
+eligible_risk_no_missing_coup_or_prior_classification,PASS,no missing values converted to risk-set zero
+coup_rate_denominators_reconcile,PASS,"(12823, 12823)"
+coup_numerators_reconcile,PASS,597.0
+India2006_native_and_adjudicated_both_retained,PASS,QC-PIPE-IND2006
+ongoing_HRD_regimes_not_terminations,PASS,1830
+US1964_invalid_coup_retained_but_not_counted,PASS,native1 excluded only in adjudication layer
+original_established_cohort_exact_2450_5_0,PASS,P&T/RoW original definition
+original_all_coup_event_counts_exact,PASS,remaining nondemocratic denominator discrepancy explicitly open
+copied_reference_denominator_not_silently_changed,PASS,recomputed6694 and reference6695 both present
+same_year_rulers_preserved,PASS,199
+premodern_domestic_depositions_include_short_spells,PASS,662
+year_precision_exposure_bounds_ordered,PASS,"measurement bounds, not CIs"
+premodern_crisis_scope_uses_crisis_date,PASS,134
+banking_onset_ID_unique,PASS,303
+banking_named_regime_and_family_endpoints_separate,PASS,no nondemocratic-family retention presented as unchanged dictatorship
+OMG_country_year_count,PASS,21548
+OMG_no_country_year_fanout,PASS,21548
+NOAA_earthquakes_pagination_complete,PASS,"{'imported_records': 6698, 'distinct_native_ids': 6698, 'expected_api_records': 6698, 'expected_pages': 34, 'acquired_pages': 34, 'modern_records': 5267, 'premodern_records': 1410, 'published_true': 6698, 'first_year': -2150, 'last_year': 2026}"
+NOAA_volcanoes_pagination_complete,PASS,"{'imported_records': 903, 'distinct_native_ids': 903, 'expected_api_records': 903, 'expected_pages': 5, 'acquired_pages': 5, 'modern_records': 701, 'premodern_records': 201, 'published_true': 0, 'first_year': -4360, 'last_year': 2026}"
+NOAA_tsunamis_events_pagination_complete,PASS,"{'imported_records': 3145, 'distinct_native_ids': 3145, 'expected_api_records': 3145, 'expected_pages': 16, 'acquired_pages': 16, 'modern_records': 2555, 'premodern_records': 573, 'published_true': 3145, 'first_year': -2000, 'last_year': 2026}"
+official_mirror_MD5_WhoGov_within_V4.0.csv,PASS,3bb6b1fd56c23b3c668e4d370a360c43
+official_mirror_MD5_WhoGov_crosssectional_V4.0.csv,PASS,d38ca806e91baac27d74c3afbfedd92a
+WhoGov_person_count_matches_raw_and_May_note,PASS,raw60348; README60458 remains an explicit source-version/count conflict
+WGEU_government_ID_unique,PASS,1910
+WGEU_all_identified_details_resolved_or_logged,PASS,"{'discovered_cabinet_links': 1910, 'country_start_records': 1910, 'detail_government_records': 1910, 'member_records': 29564, 'countries': 48, 'first_start': '1848-12-20', 'last_start': '2026-02-11', 'unacquired_or_wrong_content': 0}"
+narrative_passages_source_and_code_links,PASS,30
+manual_case_source_IDs_resolve,PASS,[]
+core_table_source_IDs_resolve,PASS,[]
+Dryad_original_member_checksums_match,PASS,"[{'name': 'Data_Dictionary_Navigating_Polycrisis.xlsx', 'sha256': '15918b010e85ab03546f29698b88fef6641e2afb058349e1ca02fc4ea979776e', 'dryad_digest': '15918b010e85ab03546f29698b88fef6641e2afb058349e1ca02fc4ea979776e', 'match': True}, {'name': 'README_Navigating_Polycrisis.md', 'sha256': '405343c22bc1237bdca843cbb19374a20dbd0297fb89b19e8fcc8e25c6dfb331', 'dryad_digest': '405343c22bc1237bdca843cbb19374a20dbd0297fb89b19e8fcc8e25c6dfb331', 'match': True}, {'name': 'Data_from_Navigating_Polycrisis.csv', 'sha256': 'cff3b00b7218d3d562dc4ab30d47a8d921740cbc888ee27fed478ae7d09a6739', 'dryad_digest': 'cff3b00b7218d3d562dc4ab30d47a8d921740cbc888ee27fed478ae7d09a6739', 'match': True}]"
+independent_review_status_honest,PASS,no automated check represented as independent historical coding

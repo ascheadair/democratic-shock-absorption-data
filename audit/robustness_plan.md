@@ -1,0 +1,5 @@
+# Robustness performed and remaining
+
+Performed: preceding-year source classification; explicit native identifier reconciliation and conservative same-year-code sensitivity; native versus adjudicated source values; maturity cutoffs5/10/20/30; same-year Downes FIRC exclusion as a limited sensitivity; within-entity/period comparisons among source units observed under both families; source RoW/BMR disagreements; premodern year-precision and zero-duration sensitivity; original postwar result reproduction with boundary differences exposed.
+
+Remaining: matched shocks with severity, region, wealth and state-capacity covariates; chronological external action and support adjustment; competing risks and recurrent events with state/regime/government object distinctions; source-definition and constitutional-continuity sensitivity; censoring and partial identification; representative narrative double coding; matched contemporaneous premodern institutional comparisons. A global250-year causal estimate or comprehensive world attempt denominator has not been estimated. See task-level evidence requirements.

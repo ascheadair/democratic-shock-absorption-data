@@ -1,0 +1,144 @@
+REBUILD build_historical_layers.py
+VDEM (28092, 649)
+/workspace/scratch/b94084fbe9fa/Full_History_Research_v2/scripts/build_historical_layers.py:113: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  d["regime_id_label"]=d["regime_id"]
+HRD 1996 1830
+period        pre_regime  risk_years  successful_coups  distinct_source_units  first_year  last_year  successful_coups_per_1000_risk_years
+    M1    democratic_BMR          47               0.0                      1        1801       1847                              0.000000
+    M1 nondemocratic_BMR         496              56.0                     26        1801       1847                            112.903226
+    M2    democratic_BMR         405               2.0                     16        1848       1913                              4.938272
+    M2 nondemocratic_BMR        1852             157.0                     39        1848       1913                             84.773218
+    M3    democratic_BMR         647              15.0                     33        1914       1945                             23.183926
+    M3 nondemocratic_BMR        1044              81.0                     50        1914       1945                             77.586207
+    M4    democratic_BMR        1864              44.0                     81        1946       1990                             23.605150
+    M4 nondemocratic_BMR        3387             197.0                    123        1946       1990                             58.163567
+    M5    democratic_BMR        1667              12.0                    116        1991       2008                              7.198560
+    M5 nondemocratic_BMR        1414              34.0                    110        1991       2008                             24.045262
+{
+  "vdem_rows": 28092,
+  "vdem_countries": 202,
+  "hrd_spells": 1996,
+  "hrd_termination_events": 1830,
+  "hrd_pre1946_terminations": 1063,
+  "hrd_by_end_period": {
+    "M1": 301,
+    "M2": 383,
+    "M3": 379,
+    "M4": 544,
+    "M5": 223
+  },
+  "pipe_rows": 18235,
+  "pipe_countries": 205,
+  "pipe_successful_coups_native_sum": 652.0,
+  "pipe_selfcoup_years_native": 135,
+  "rr_year_rows": 15190,
+  "rr_countries": 70,
+  "rr_positive_crisis_years": 7802
+}
+REBUILD expand_shocks_premodern.py
+famine {"events": 721, "modern_overlap": 178, "verification_status": {"as compiled (beta); not yet re-verified": 345, "transcribed from published table (v0.2)": 247, "transcribed from published dataset (v0.2)": 86, "corrected in v0.2": 34, "transcribed from published study (v0.2)": 6, "added in v0.2 (source-checked)": 2, "flagged for review": 1}}
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+brecke {"conflicts": 3708, "modern_overlap_conflicts": 1723, "premodern_start_conflicts": 1991, "first_year": 1400, "last_year": 2000, "known_total_deaths_records": 1216}
+downes {"N-FIRC-CW": {"rows": 16105, "first_year": 1816.0, "last_year": 2008.0, "firc_target_years": 112, "civilwar_onset_years": 314}, "N-FIRC-LEADYEAR": {"rows": 10989, "first_year": 1918.0, "last_year": 2003.0}, "N-FIRC-LEADSPELL": {"rows": 3060, "first_year": 1840.0, "last_year": 2004.0}, "N-CIVILIAN-WAR": {"rows": 323, "first_year": 1823.0, "last_year": 2003.0, "known_medium_death_estimates": 243}}
+crisisdb {"crisis_cases": 169, "polities": 155, "native_outcome_records": 2197, "native_codes": {"0": 1374, "1": 607, "U.susp": 158, "1.inf": 33, "0.inf": 25}}
+smith {"ruler_records": 3015, "dynasty_records": 311, "polity_century_records": 719, "ruler_polities": 156, "pre1775_ruler_years": 41534.0, "pre1775_domestic_depositions": 662, "pre1775_zero_native_duration_spells": 199, "pre1775_exposure_lower": 38762.0, "pre1775_exposure_upper": 44467.0, "modern_overlap_rulers": 82, "regions": {"Europe": 1404, "Indian_Subcontinent": 565, "Middle_East": 434, "Southeast_Asia": 255, "Inner_Asia": 185, "East_Asia": 172}}
+REBUILD analyze_historical_cohorts.py
+entities (202, 62)
+period        pre_regime  risk_years  first_year  last_year  native_successful_coups  adjudicated_successful_coups  coups_excluding_sameyear_FIRC  native_rate_per1000  adjudicated_rate_per1000  FIRC_exclusion_rate_per1000
+    M1    democratic_BMR          47        1801       1847                      0.0                           0.0                            0.0             0.000000                  0.000000                     0.000000
+    M1 nondemocratic_BMR         496        1801       1847                     56.0                          56.0                           55.0           112.903226                112.903226                   110.887097
+    M2    democratic_BMR         405        1848       1913                      2.0                           2.0                            2.0             4.938272                  4.938272                     4.938272
+    M2 nondemocratic_BMR        1852        1848       1913                    157.0                         157.0                          141.0            84.773218                 84.773218                    76.133909
+    M3    democratic_BMR         647        1914       1945                     15.0                          15.0                           15.0            23.183926                 23.183926                    23.183926
+    M3 nondemocratic_BMR        1044        1914       1945                     81.0                          81.0                           73.0            77.586207                 77.586207                    69.923372
+    M4    democratic_BMR        1864        1946       1990                     44.0                          44.0                           42.0            23.605150                 23.605150                    22.532189
+    M4 nondemocratic_BMR        3387        1946       1990                    197.0                         197.0                          183.0            58.163567                 58.163567                    54.030115
+    M5    democratic_BMR        1667        1991       2008                     12.0                          11.0                           10.0             7.198560                  6.598680                     5.998800
+    M5 nondemocratic_BMR        1414        1991       2008                     34.0                          34.0                           30.0            24.045262                 24.045262                    21.216407
+HRD period        pre_regime  country_years  named_regime_terminations  coup_terminations_native  coup_terminations_adjudicated  named_terminations_per1000_country_years  coup_terminations_per1000_country_years                                                                                           unit_note
+    M1    democratic_BMR             47                        0.0                       0.0                            0.0                                  0.000000                                 0.000000 mode of named-regime termination, not complete coup universe; democracy-family collapse is separate
+    M1 nondemocratic_BMR           1235                      104.0                      44.0                           44.0                                 84.210526                                35.627530 mode of named-regime termination, not complete coup universe; democracy-family collapse is separate
+    M2    democratic_BMR            464                       14.0                       2.0                            2.0                                 30.172414                                 4.310345 mode of named-regime termination, not complete coup universe; democracy-family collapse is separate
+    M2 nondemocratic_BMR           2782                      242.0                      96.0                           96.0                                 86.987779                                34.507549 mode of named-regime termination, not complete coup universe; democracy-family collapse is separate
+    M3    democratic_BMR            700                       59.0                      19.0                           19.0                                 84.285714                                27.142857 mode of named-regime termination, not complete coup universe; democracy-family collapse is separate
+    M3 nondemocratic_BMR           1393                      189.0                      63.0                           63.0                                135.678392                                45.226131 mode of named-regime termination, not complete coup universe; democracy-family collapse is separate
+    M4    democratic_BMR           1736                       64.0                      39.0                           38.0                                 36.866359                                21.889401 mode of named-regime termination, not complete coup universe; democracy-family collapse is separate
+    M4 nondemocratic_BMR           3481                      330.0                     167.0                          167.0                                 94.800345                                47.974720 mode of named-regime termination, not complete coup universe; democracy-family collapse is separate
+    M5    democratic_BMR           2110                       47.0                      17.0                           17.0                                 22.274882                                 8.056872 mode of named-regime termination, not complete coup universe; democracy-family collapse is separate
+    M5 nondemocratic_BMR           1814                      151.0                      33.0                           33.0                                 83.241455                                18.191841 mode of named-regime termination, not complete coup universe; democracy-family collapse is separate
+bank onsets 303
+restorations 99 67
+REBUILD import_omg.py
+{
+  "native_phases": 1809,
+  "unique_campaign_ids": 1463,
+  "unique_country_free_campaign_ids": 1460,
+  "native_phase_countries": 149,
+  "author_coverage_countries": 151,
+  "phases_start_before1900": 381,
+  "phases_start_before1789": 1,
+  "country_years_in_file": 21548,
+  "rows_within_author_window": 21548,
+  "movement_year_rows": 6295,
+  "source_documents_preserved": "N-OMG-DOCS original archive plus derived paragraph text",
+  "count_discrepancy_note": "downloaded v1 files contain1809 phases; codebook describes1805; paper abstract1452 campaigns. Preserve releases and report actual counts."
+}
+REBUILD build_cases_and_claims.py
+case profiles 18 event records 33 source-linked claims 108 OMG seizure candidates 86
+REBUILD complete_analytic_layers.py
+                 group  user_reference_risk_years  user_reference_attempts  user_reference_successful_coups  reproduced_risk_years  reproduced_attempts  reproduced_successful_coups  risk_years_if_event_year_panel_row_required  risk_year_difference  attempt_difference  success_difference  reproduced_successful_per1000                                                     audit_status        source_ids                                                      source_paths
+ all_democratic_family                       4379                       54                               23                   4379                 54.0                         23.0                                         4378                     0                 0.0                 0.0                       5.252341                                                      exact_match S-PT|S-VDEM|S-COW original normalized regime-year and shock tables frozen unchanged
+democratic_prior20plus                       2450                        5                                0                   2450                  5.0                          0.0                                         2450                     0                 0.0                 0.0                       0.000000                                                      exact_match S-PT|S-VDEM|S-COW original normalized regime-year and shock tables frozen unchanged
+         nondemocratic                       6695                      434                              219                   6694                434.0                        219.0                                         6692                    -1                 0.0                 0.0                      32.715865 denominator_boundary_difference_open; no invented reconciliation S-PT|S-VDEM|S-COW original normalized regime-year and shock tables frozen unchanged
+current V-Dem named endings 1700
+REBUILD build_material_context.py
+{
+  "nmc_records": 17121,
+  "nmc_first_year": 1816,
+  "nmc_last_year": 2022,
+  "nmc_source_units": 217,
+  "source_quality_fields": [
+    "irstqualitycode",
+    "irstanomalycode",
+    "pecqualitycode",
+    "pecanomalycode",
+    "tpopqualitycode",
+    "tpopanomalycode",
+    "upopqualitycode",
+    "upopanomalycode"
+  ],
+  "ambiguous_vdem_keys_excluded": 0,
+  "vdem_entity_links": 16309,
+  "row_bmr_disagreements": 1169
+}
+REBUILD import_governments_and_hazards.py
+hcab {"cabinet_spells": 407, "countries": 20, "coalition_party_spells": 1239, "first_start": "1918-09-09", "last_start": "1958-06-02"}
+whogov {"country_years": 9495, "countries": 177, "person_position_years": 272402, "unique_native_record_ids": 268550, "distinct_nonmissing_country_person_name_pairs": 60348, "source_dated_government_subset": 1044, "first_year": 1963, "last_year": 2025}
+wgeu {"discovered_cabinet_links": 1910, "country_start_records": 1910, "detail_government_records": 1910, "member_records": 29564, "countries": 48, "first_start": "1848-12-20", "last_start": "2026-02-11", "unacquired_or_wrong_content": 0}
+hazards {"earthquakes": {"imported_records": 6698, "distinct_native_ids": 6698, "expected_api_records": 6698, "expected_pages": 34, "acquired_pages": 34, "modern_records": 5267, "premodern_records": 1410, "published_true": 6698, "first_year": -2150, "last_year": 2026}, "volcanoes": {"imported_records": 903, "distinct_native_ids": 903, "expected_api_records": 903, "expected_pages": 5, "acquired_pages": 5, "modern_records": 701, "premodern_records": 201, "published_true": 0, "first_year": -4360, "last_year": 2026}, "tsunamis_events": {"imported_records": 3145, "distinct_native_ids": 3145, "expected_api_records": 3145, "expected_pages": 16, "acquired_pages": 16, "modern_records": 2555, "premodern_records": 573, "published_true": 3145, "first_year": -2000, "last_year": 2026}, "stefanski": {"country_years": 25245, "countries": 33, "positive_country_years": 562, "positive_modern_years": 272, "first_year": 1252, "last_year": 2016}}
+REBUILD preserve_readable_sources.py
+readable source texts 2281
+REBUILD build_intervention_narrative.py
+narrative passages 30
+REBUILD finalize_research.py
+registered sources 2261 new acquisitions 2153 core table families 18
+REBUILD write_handoff.py
+wrote research handoff 3200 words
+REBUILD validate_package.py
+{
+  "checks": 36,
+  "passed": 34,
+  "failed": 2,
+  "independent_second_coding_performed": false,
+  "all_research_completion_gates_passed": false
+}
+                                               check status                                                                                                                                                                                                                                                detail
+HTTP200_challenges_excluded_from_content_acquisition   FAIL                                                                                 [{'source_id': 'N-CRISISDB-PAPER', 'acquisition_audit_status': 'acquired'}, {'source_id': 'N-NZ-FLU-ARCH', 'acquisition_audit_status': 'blocked_response_preserved'}]
+       WhoGov_person_count_reconciles_current_README   FAIL {'country_years': 9495, 'countries': 177, 'person_position_years': 272402, 'unique_native_record_ids': 268550, 'distinct_nonmissing_country_person_name_pairs': 60348, 'source_dated_government_subset': 1044, 'first_year': 1963, 'last_year': 2025}
+Traceback (most recent call last):
+  File "/workspace/scratch/b94084fbe9fa/Full_History_Research_v2/scripts/reproduce.py", line 12, in <module>
+    subprocess.run([sys.executable,str(SCRIPTS/stage)],check=True)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python', '/workspace/scratch/b94084fbe9fa/Full_History_Research_v2/scripts/validate_package.py']' returned non-zero exit status 1.

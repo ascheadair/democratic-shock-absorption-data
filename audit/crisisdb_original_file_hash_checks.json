@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Data_Dictionary_Navigating_Polycrisis.xlsx",
+    "sha256": "15918b010e85ab03546f29698b88fef6641e2afb058349e1ca02fc4ea979776e",
+    "dryad_digest": "15918b010e85ab03546f29698b88fef6641e2afb058349e1ca02fc4ea979776e",
+    "match": true
+  },
+  {
+    "name": "README_Navigating_Polycrisis.md",
+    "sha256": "405343c22bc1237bdca843cbb19374a20dbd0297fb89b19e8fcc8e25c6dfb331",
+    "dryad_digest": "405343c22bc1237bdca843cbb19374a20dbd0297fb89b19e8fcc8e25c6dfb331",
+    "match": true
+  },
+  {
+    "name": "Data_from_Navigating_Polycrisis.csv",
+    "sha256": "cff3b00b7218d3d562dc4ab30d47a8d921740cbc888ee27fed478ae7d09a6739",
+    "dryad_digest": "cff3b00b7218d3d562dc4ab30d47a8d921740cbc888ee27fed478ae7d09a6739",
+    "match": true
+  }
+]

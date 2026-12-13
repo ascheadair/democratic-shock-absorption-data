@@ -1,0 +1,800 @@
+[
+  {
+    "id": "N-HRD-REPL",
+    "status": "failed",
+    "bytes": null,
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "N-HRD-APP",
+    "status": "failed",
+    "bytes": null,
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "N-HRD-PHD",
+    "status": "acquired",
+    "bytes": 399071,
+    "error": null
+  },
+  {
+    "id": "N-PIPE",
+    "status": "acquired",
+    "bytes": 8460737,
+    "error": null
+  },
+  {
+    "id": "N-PIPE-CB",
+    "status": "acquired",
+    "bytes": 161449,
+    "error": null
+  },
+  {
+    "id": "N-RR",
+    "status": "acquired",
+    "bytes": 1634548,
+    "error": null
+  },
+  {
+    "id": "N-RR-PAGE",
+    "status": "acquired",
+    "bytes": 95475,
+    "error": null
+  },
+  {
+    "id": "N-RR-AUTHOR",
+    "status": "acquired",
+    "bytes": 69740,
+    "error": null
+  },
+  {
+    "id": "N-MONARCH-PAPER",
+    "status": "acquired",
+    "bytes": 611302,
+    "error": null
+  },
+  {
+    "id": "N-VDEM-PAGE",
+    "status": "acquired",
+    "bytes": 42515,
+    "error": null
+  },
+  {
+    "id": "N-PIPE-PAGE",
+    "status": "acquired",
+    "bytes": 109813,
+    "error": null
+  },
+  {
+    "id": "N-PIPE-FOLDER",
+    "status": "acquired",
+    "bytes": 3004,
+    "error": null
+  },
+  {
+    "id": "N-HRD-PAGE",
+    "status": "acquired",
+    "bytes": 24675,
+    "error": null
+  },
+  {
+    "id": "N-SES-PAGE",
+    "status": "acquired",
+    "bytes": 29825,
+    "error": null
+  },
+  {
+    "id": "N-HRD-REPL-AUTHOR",
+    "status": "failed",
+    "bytes": null,
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "N-HRD-2023",
+    "status": "acquired",
+    "bytes": 13278117,
+    "error": null
+  },
+  {
+    "id": "N-US-ARTICLES",
+    "status": "acquired",
+    "bytes": 60477,
+    "error": null
+  },
+  {
+    "id": "N-US-ARTICLES-LOC",
+    "status": "acquired",
+    "bytes": 41517,
+    "error": null
+  },
+  {
+    "id": "N-UK-CIVIL",
+    "status": "acquired",
+    "bytes": 103948,
+    "error": null
+  },
+  {
+    "id": "N-UK-RESTORE",
+    "status": "acquired",
+    "bytes": 104132,
+    "error": null
+  },
+  {
+    "id": "N-UK-PROTECT",
+    "status": "acquired",
+    "bytes": 104447,
+    "error": null
+  },
+  {
+    "id": "N-ATHENS-322",
+    "status": "acquired",
+    "bytes": 116278,
+    "error": null
+  },
+  {
+    "id": "N-ATHENS-307",
+    "status": "acquired",
+    "bytes": 27779,
+    "error": null
+  },
+  {
+    "id": "N-FAMINE-CATALOG",
+    "status": "acquired",
+    "bytes": 973345,
+    "error": null
+  },
+  {
+    "id": "N-FAMINE-PAGE",
+    "status": "acquired",
+    "bytes": 45471,
+    "error": null
+  },
+  {
+    "id": "N-CRISISDB-DATA",
+    "status": "failed",
+    "bytes": null,
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "N-CRISISDB-CB",
+    "status": "failed",
+    "bytes": null,
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "N-CRISISDB-README",
+    "status": "failed",
+    "bytes": null,
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "N-CRISISDB-PAPER",
+    "status": "acquired",
+    "bytes": 5581,
+    "error": null
+  },
+  {
+    "id": "N-FIRC-DOWNES",
+    "status": "acquired",
+    "bytes": 410520,
+    "error": null
+  },
+  {
+    "id": "N-OROURKE",
+    "status": "acquired",
+    "bytes": 485260,
+    "error": null
+  },
+  {
+    "id": "N-NEWBURGH",
+    "status": "acquired",
+    "bytes": 83342,
+    "error": null
+  },
+  {
+    "id": "N-NEWBURGH-PRIMARY",
+    "status": "acquired",
+    "bytes": 84679,
+    "error": null
+  },
+  {
+    "id": "N-DUTCH-1787",
+    "status": "acquired",
+    "bytes": 128649,
+    "error": null
+  },
+  {
+    "id": "N-DUTCH-ISRAEL",
+    "status": "failed",
+    "bytes": null,
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "N-MONARCH-FINAL",
+    "status": "acquired",
+    "bytes": 344035,
+    "error": null
+  },
+  {
+    "id": "N-US-DECLARATION",
+    "status": "acquired",
+    "bytes": 48690,
+    "error": null
+  },
+  {
+    "id": "N-US-CONSTITUTION",
+    "status": "acquired",
+    "bytes": 70555,
+    "error": null
+  },
+  {
+    "id": "N-FIRC-CW",
+    "status": "acquired",
+    "bytes": 3931335,
+    "error": null
+  },
+  {
+    "id": "N-FIRC-LEADYEAR",
+    "status": "acquired",
+    "bytes": 2394219,
+    "error": null
+  },
+  {
+    "id": "N-FIRC-LEADSPELL",
+    "status": "acquired",
+    "bytes": 597385,
+    "error": null
+  },
+  {
+    "id": "N-FIRC-CB",
+    "status": "acquired",
+    "bytes": 1025401,
+    "error": null
+  },
+  {
+    "id": "N-CIVILIAN-WAR",
+    "status": "acquired",
+    "bytes": 55217,
+    "error": null
+  },
+  {
+    "id": "N-CIVILIAN-CB",
+    "status": "acquired",
+    "bytes": 609666,
+    "error": null
+  },
+  {
+    "id": "N-DOWNES-PAGE",
+    "status": "acquired",
+    "bytes": 35950,
+    "error": null
+  },
+  {
+    "id": "N-DRYAD-API",
+    "status": "acquired",
+    "bytes": 7019,
+    "error": null
+  },
+  {
+    "id": "N-CRISISDB-API-DATA",
+    "status": "failed",
+    "bytes": null,
+    "error": "HTTPError: HTTP Error 401: Unauthorized"
+  },
+  {
+    "id": "N-CRISISDB-API-CB",
+    "status": "failed",
+    "bytes": null,
+    "error": "HTTPError: HTTP Error 401: Unauthorized"
+  },
+  {
+    "id": "N-SHAYS",
+    "status": "acquired",
+    "bytes": 89026,
+    "error": null
+  },
+  {
+    "id": "N-KANTO",
+    "status": "acquired",
+    "bytes": 9001,
+    "error": null
+  },
+  {
+    "id": "N-KANTO-JP",
+    "status": "acquired",
+    "bytes": 13479,
+    "error": null
+  },
+  {
+    "id": "N-NZ-FLU",
+    "status": "failed",
+    "bytes": null,
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "N-NZ-FLU-ARCH",
+    "status": "acquired",
+    "bytes": 212,
+    "error": null
+  },
+  {
+    "id": "N-KAZAKH-1916",
+    "status": "acquired",
+    "bytes": 123755,
+    "error": null
+  },
+  {
+    "id": "N-KAZAKH-1916-RU",
+    "status": "acquired",
+    "bytes": 199962,
+    "error": null
+  },
+  {
+    "id": "N-BRECKE",
+    "status": "acquired",
+    "bytes": 308092,
+    "error": null
+  },
+  {
+    "id": "N-BRECKE-CB",
+    "status": "failed",
+    "bytes": null,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "id": "N-ARISTOTLE",
+    "status": "acquired",
+    "bytes": 69552,
+    "error": null
+  },
+  {
+    "id": "N-CRISISDB-XML",
+    "status": "acquired",
+    "bytes": 103342,
+    "error": null
+  },
+  {
+    "id": "N-CRISISDB-ZIP",
+    "status": "acquired",
+    "bytes": 285591,
+    "error": null
+  },
+  {
+    "id": "N-CRISISDB-FILES",
+    "status": "acquired",
+    "bytes": 2183,
+    "error": null
+  },
+  {
+    "id": "N-SMITH-RULERS",
+    "status": "acquired",
+    "bytes": 426126,
+    "error": null
+  },
+  {
+    "id": "N-SMITH-DYN",
+    "status": "acquired",
+    "bytes": 55907,
+    "error": null
+  },
+  {
+    "id": "N-SMITH-POLITY",
+    "status": "acquired",
+    "bytes": 72502,
+    "error": null
+  },
+  {
+    "id": "N-SMITH-CB",
+    "status": "acquired",
+    "bytes": 1694290,
+    "error": null
+  },
+  {
+    "id": "N-SMITH-README",
+    "status": "acquired",
+    "bytes": 8298,
+    "error": null
+  },
+  {
+    "id": "N-SMITH-CODE",
+    "status": "acquired",
+    "bytes": 57198,
+    "error": null
+  },
+  {
+    "id": "N-ROME-PAPER",
+    "status": "acquired",
+    "bytes": 592892,
+    "error": null
+  },
+  {
+    "id": "N-US-CRA1964",
+    "status": "acquired",
+    "bytes": 139988,
+    "error": null
+  },
+  {
+    "id": "N-BRECKE-CB-AUTHOR",
+    "status": "acquired",
+    "bytes": 48004,
+    "error": null
+  },
+  {
+    "id": "N-INDIA-PM",
+    "status": "failed",
+    "bytes": null,
+    "error": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+    "id": "N-FRANCE-US1778",
+    "status": "acquired",
+    "bytes": 44739,
+    "error": null
+  },
+  {
+    "id": "N-US-PARIS1783",
+    "status": "acquired",
+    "bytes": 49346,
+    "error": null
+  },
+  {
+    "id": "N-ICELAND",
+    "status": "acquired",
+    "bytes": 175449,
+    "error": null
+  },
+  {
+    "id": "N-VENICE",
+    "status": "acquired",
+    "bytes": 66550,
+    "error": null
+  },
+  {
+    "id": "N-HAUD-GOV",
+    "status": "acquired",
+    "bytes": 139863,
+    "error": null
+  },
+  {
+    "id": "N-HAUD-CREATION",
+    "status": "acquired",
+    "bytes": 127729,
+    "error": null
+  },
+  {
+    "id": "N-POLYBIUS6",
+    "status": "acquired",
+    "bytes": 150351,
+    "error": null
+  },
+  {
+    "id": "N-SWISS1798",
+    "status": "acquired",
+    "bytes": 156749,
+    "error": null
+  },
+  {
+    "id": "N-SWISS-OLD",
+    "status": "acquired",
+    "bytes": 135438,
+    "error": null
+  },
+  {
+    "id": "N-PRT75-CA",
+    "status": "acquired",
+    "bytes": 34063,
+    "error": null
+  },
+  {
+    "id": "N-PRT76-CA",
+    "status": "acquired",
+    "bytes": 35414,
+    "error": null
+  },
+  {
+    "id": "N-USAID-SERBIA",
+    "status": "failed",
+    "bytes": null,
+    "error": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+    "id": "N-CONG-AID",
+    "status": "acquired",
+    "bytes": 163015,
+    "error": null
+  },
+  {
+    "id": "N-OMG",
+    "status": "acquired",
+    "bytes": 44377929,
+    "error": null
+  },
+  {
+    "id": "N-OMG-DOCS",
+    "status": "acquired",
+    "bytes": 26678302,
+    "error": null
+  },
+  {
+    "id": "N-OMG-CB",
+    "status": "acquired",
+    "bytes": 658897,
+    "error": null
+  },
+  {
+    "id": "N-OMG-RULES",
+    "status": "acquired",
+    "bytes": 342846,
+    "error": null
+  },
+  {
+    "id": "N-OMG-PAGE",
+    "status": "acquired",
+    "bytes": 29070,
+    "error": null
+  },
+  {
+    "id": "N-OMG-PAPER",
+    "status": "acquired",
+    "bytes": 171164,
+    "error": null
+  },
+  {
+    "id": "N-TILLY-BRIT",
+    "status": "failed",
+    "bytes": null,
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "N-INDIA-PMLIST",
+    "status": "acquired",
+    "bytes": 77453,
+    "error": null
+  },
+  {
+    "id": "N-OMG-STATA",
+    "status": "acquired",
+    "bytes": 202426716,
+    "error": null
+  },
+  {
+    "id": "N-GORDON1780",
+    "status": "acquired",
+    "bytes": 105438,
+    "error": null
+  },
+  {
+    "id": "N-US-CW-MORTALITY",
+    "status": "acquired",
+    "bytes": 31884,
+    "error": null
+  },
+  {
+    "id": "N-US-CW-NARRATIVE",
+    "status": "acquired",
+    "bytes": 44587,
+    "error": null
+  },
+  {
+    "id": "N-ALTHING-HISTORY",
+    "status": "failed",
+    "bytes": null,
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "N-WASHINGTON-RESIGN",
+    "status": "acquired",
+    "bytes": 9884,
+    "error": null
+  },
+  {
+    "id": "N-HAUD1779",
+    "status": "acquired",
+    "bytes": 44475,
+    "error": null
+  },
+  {
+    "id": "N-CHINA-CONTINUITY",
+    "status": "acquired",
+    "bytes": 24906,
+    "error": null
+  },
+  {
+    "id": "N-OPENSTAX-GREECE",
+    "status": "acquired",
+    "bytes": 370375,
+    "error": null
+  },
+  {
+    "id": "N-LEV-ZIB-EXCERPT",
+    "status": "acquired",
+    "bytes": 171634,
+    "error": null
+  },
+  {
+    "id": "N-CORNELL2020-PREVIEW",
+    "status": "acquired",
+    "bytes": 199609,
+    "error": null
+  },
+  {
+    "id": "N-CORNELL2020-PILLARS",
+    "status": "failed",
+    "bytes": null,
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "N-SVOLIK-EQUILIBRIUM",
+    "status": "acquired",
+    "bytes": 1627382,
+    "error": null
+  },
+  {
+    "id": "N-PRZEWORSKI-CONFLICT",
+    "status": "failed",
+    "bytes": null,
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "N-KAPP1920",
+    "status": "acquired",
+    "bytes": 18287,
+    "error": null
+  },
+  {
+    "id": "N-KAPP-STRIKE",
+    "status": "acquired",
+    "bytes": 164254,
+    "error": null
+  },
+  {
+    "id": "N-BEER1923",
+    "status": "acquired",
+    "bytes": 1059492,
+    "error": null
+  },
+  {
+    "id": "N-JAPAN1936",
+    "status": "acquired",
+    "bytes": 9248,
+    "error": null
+  },
+  {
+    "id": "N-DEC1825",
+    "status": "acquired",
+    "bytes": 62064,
+    "error": null
+  },
+  {
+    "id": "N-ALTHING-OLDER",
+    "status": "failed",
+    "bytes": null,
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "N-HCAB-PAGE",
+    "status": "acquired",
+    "bytes": 107179,
+    "error": null
+  },
+  {
+    "id": "N-HCAB-CB",
+    "status": "acquired",
+    "bytes": 290941,
+    "error": null
+  },
+  {
+    "id": "N-WHOGOV-API",
+    "status": "acquired",
+    "bytes": 24038,
+    "error": null
+  },
+  {
+    "id": "N-HISTGOV-PAGE",
+    "status": "acquired",
+    "bytes": 3487,
+    "error": null
+  },
+  {
+    "id": "N-WHOGOV-PAGE",
+    "status": "acquired",
+    "bytes": 4252,
+    "error": null
+  },
+  {
+    "id": "N-WGEU-PAGE",
+    "status": "acquired",
+    "bytes": 96602,
+    "error": null
+  },
+  {
+    "id": "N-WGEU-DATA-PAGE",
+    "status": "acquired",
+    "bytes": 63916,
+    "error": null
+  },
+  {
+    "id": "N-HCAB",
+    "status": "acquired",
+    "bytes": 66332,
+    "error": null
+  },
+  {
+    "id": "N-WHOGOV-WITHIN",
+    "status": "failed",
+    "bytes": null,
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "N-WHOGOV-CROSS",
+    "status": "failed",
+    "bytes": null,
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "N-WHOGOV-CB",
+    "status": "failed",
+    "bytes": null,
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "N-WHOGOV-README",
+    "status": "acquired",
+    "bytes": 6152,
+    "error": null
+  },
+  {
+    "id": "N-WHOGOV-UPDATE",
+    "status": "failed",
+    "bytes": null,
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "N-WGEU-CABINETS",
+    "status": "acquired",
+    "bytes": 791039,
+    "error": null
+  },
+  {
+    "id": "N-WGEU-APP",
+    "status": "acquired",
+    "bytes": 259026,
+    "error": null
+  },
+  {
+    "id": "N-WHOGOV-UIO-WITHIN",
+    "status": "acquired",
+    "bytes": 81988672,
+    "error": null
+  },
+  {
+    "id": "N-WHOGOV-UIO-CROSS",
+    "status": "acquired",
+    "bytes": 3720647,
+    "error": null
+  },
+  {
+    "id": "N-WHOGOV-UIO-UPDATE",
+    "status": "acquired",
+    "bytes": 57612,
+    "error": null
+  },
+  {
+    "id": "N-WHOGOV-NUFF-CB",
+    "status": "acquired",
+    "bytes": 121885,
+    "error": null
+  },
+  {
+    "id": "N-WHOGOV-NUFF-APP",
+    "status": "acquired",
+    "bytes": 389129,
+    "error": null
+  },
+  {
+    "id": "N-WGEU-GB",
+    "status": "acquired",
+    "bytes": 87367,
+    "error": null
+  }
+]

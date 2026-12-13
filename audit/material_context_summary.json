@@ -1,0 +1,19 @@
+{
+  "nmc_records": 17121,
+  "nmc_first_year": 1816,
+  "nmc_last_year": 2022,
+  "nmc_source_units": 217,
+  "source_quality_fields": [
+    "irstqualitycode",
+    "irstanomalycode",
+    "pecqualitycode",
+    "pecanomalycode",
+    "tpopqualitycode",
+    "tpopanomalycode",
+    "upopqualitycode",
+    "upopanomalycode"
+  ],
+  "ambiguous_vdem_keys_excluded": 0,
+  "vdem_entity_links": 16309,
+  "row_bmr_disagreements": 1169
+}

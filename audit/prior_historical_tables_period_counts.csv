@@ -1,0 +1,16 @@
+path,period,records,date_field
+prior_release/04_regime_spells/constitutional_events.csv,M1,151,event_date
+prior_release/04_regime_spells/constitutional_events.csv,M2,405,event_date
+prior_release/04_regime_spells/constitutional_events.csv,M3,411,event_date
+prior_release/04_regime_spells/constitutional_events.csv,M4,1607,event_date
+prior_release/04_regime_spells/constitutional_events.csv,M5,1559,event_date
+prior_release/05_governments_leaders/leader_spells.csv,M1,3,start_date
+prior_release/05_governments_leaders/leader_spells.csv,M2,619,start_date
+prior_release/05_governments_leaders/leader_spells.csv,M3,736,start_date
+prior_release/05_governments_leaders/leader_spells.csv,M4,1192,start_date
+prior_release/05_governments_leaders/leader_spells.csv,M5,492,start_date
+prior_release/06_shocks/historical_war_participation.csv,M1,101,first_participation_start
+prior_release/06_shocks/historical_war_participation.csv,M2,332,first_participation_start
+prior_release/06_shocks/historical_war_participation.csv,M3,187,first_participation_start
+prior_release/06_shocks/historical_war_participation.csv,M4,291,first_participation_start
+prior_release/06_shocks/historical_war_participation.csv,M5,217,first_participation_start

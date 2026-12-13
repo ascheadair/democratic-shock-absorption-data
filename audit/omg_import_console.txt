@@ -1,0 +1,14 @@
+{
+  "native_phases": 1809,
+  "unique_campaign_ids": 1463,
+  "unique_country_free_campaign_ids": 1460,
+  "native_phase_countries": 149,
+  "author_coverage_countries": 151,
+  "phases_start_before1900": 381,
+  "phases_start_before1789": 1,
+  "country_years_in_file": 21548,
+  "rows_within_author_window": 21548,
+  "movement_year_rows": 6295,
+  "source_documents_preserved": "N-OMG-DOCS original archive plus derived paragraph text",
+  "count_discrepancy_note": "downloaded v1 files contain1809 phases; codebook describes1805; paper abstract1452 campaigns. Preserve releases and report actual counts."
+}

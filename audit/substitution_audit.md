@@ -1,0 +1,8 @@
+# Substitution audit
+
+1. Required period replaced by later period? No.1775–2025 remains the research population, with substantive earlier event families and separate risk-set coverage. The1801–2008 PIPE/BMR joint comparison is explicitly bounded and does not purport to exhaust the population.
+2. Core variable represented only by proxy? Actual cabinet/coalition and ruler/dynasty data have been added. Worldwide early cabinet/coalition histories and complete recovery dimensions remain partial. Chief executives, GDP, regime labels or party snapshots are not declared substitutes.
+3. Global claim based on regional subset? The new European cabinet and Eurasian premodern layers are labeled regional. They are not used as global denominators. The earliest M1 democratic coup cell is explicitly47 US years.
+4. Missing early series left unresearched because a dataset began later? Alternative historical sources, author datasets, archives, original documents and country chronologies were pursued. Residual gaps have a concrete source/search record and assigned next evidence; they remain open.
+5. Premodern research reduced to examples or genealogy? No. Ruler, dynasty, polity-century, selected-crisis, conflict, disaster and epidemic records supplement institutional case dossiers and nondemocratic comparators. Incommensurate denominators remain separate.
+6. Nominal dates mistaken for substantive coverage? No. Field coverage and units are reported. Early Archigos start dates are retrospective inclusion in a later sample; RoW categories start1900; pre1775 polity dates do not date the crisis. Full census/independent-review gates remain open. Passing a deterministic import check does not close them.
