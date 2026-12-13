@@ -1,0 +1,12 @@
+dependent_source,related_source_or_citation,relation,interpretation
+S-VDEMF,N-HRD-2023,shared_HRD_lineage,"annual named regimes share original historical-regime research;2023 andv16 are different releases, not independent evidence"
+N-OMG,N-OMG-STATA,same_v1_release_two_formats,different native table layouts retained; only native campaign fields imported from older bundled V-Dem country-year files
+N-WHOGOV-UIO-CROSS,N-WGEU-CABINETS,source_imports_some_government_dates,WhoGov codebook cites Doring and Casal Bertoa; overlapping government dates not independent corroboration
+N-WHOGOV-UIO-CROSS,N-WHOGOV-CROSS,official_mirror_byte_equivalent,CSV MD5 matches Dataverse official file metadata
+N-WHOGOV-UIO-WITHIN,N-WHOGOV-WITHIN,official_mirror_byte_equivalent,CSV MD5 matches Dataverse official file metadata
+N-WHOGOV-UIO-UPDATE,N-WHOGOV-UPDATE,different_document_versions,UiO May note and Dataverse update have different bytes and reported people totals; no false equivalence
+N-SMITH-RULERS,Kokkonen_Sundell2014,partial_underlying_data_overlap,Smith combines and expands earlier ruler data; do not add sample sizes as independent populations
+S-VDEMF,Fariss_et_al2021,third_party_latent_model,e_gdppc/e_gdp/e_pop are model estimates with source uncertainty; not primary observed annual economic counts
+N-STEFANSKI-DATA,Maddison_Project2018,source_GDP_and_population_lineage,"paper appendix documents historical GDP, population interpolation, mortality averaging and allocation"
+N-FAMINE-CATALOG,multiple_embedded_historical_sources,versioned_compilation,original references CSV and regional underlying tables retained; preliminary and overlapping catalogue entries
+N-NOAA-EARTHQUAKES-P001,N-NOAA-TSUNAMIS-EVENTS-P001,linked_hazards,native cross-hazard IDs and combined loss totals can overlap; do not sum as independent deaths
